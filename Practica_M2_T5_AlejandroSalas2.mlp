@@ -1,0 +1,42 @@
+<!DOCTYPE MeshLabDocument>
+<MeshLabProject>
+ <MeshGroup>
+  <MLMesh label="akadimia-athinon-national-arch-museum-athens.ply" idInFile="-1" filename="Practica_M2_T5_AlejandroSalas10.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointColor="252 233 79 255" wireWidth="1" boxColor="234 234 234 255" wireColor="64 64 64 255" solidColor="192 192 192 255" pointSize="3">000111010000000010000100010001001110000010100000000100111010000000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="Poisson mesh" idInFile="-1" filename="Practica_M2_T5_AlejandroSalas.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointColor="252 233 79 255" wireWidth="1" boxColor="234 234 234 255" wireColor="64 64 64 255" solidColor="192 192 192 255" pointSize="3">100001010000000010000100010001011110000010100000000100111010000000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="Poisson mesh(1)" idInFile="-1" filename="Practica_M2_T5_AlejandroSalas10000.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointColor="252 233 79 255" wireWidth="1" boxColor="234 234 234 255" wireColor="64 64 64 255" solidColor="192 192 192 255" pointSize="3">010001010000000010000110010001001110000010100000010100111010000000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="10000" idInFile="-1" filename="Practica_M2_T5_AlejandroSalas10000.ply" visible="1">
+   <MLMatrix44>
+1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointColor="252 233 79 255" wireWidth="1" boxColor="234 234 234 255" wireColor="64 64 64 255" solidColor="192 192 192 255" pointSize="3">100111000000000010000100010001011110000010100000000100111010000100001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="VoroAtlas" idInFile="-1" filename="VoroAtlas.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointColor="252 233 79 255" wireWidth="1" boxColor="234 234 234 255" wireColor="64 64 64 255" solidColor="192 192 192 255" pointSize="3">100001000000000000000100000001010100010010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="VoroAtlas(1)" idInFile="-1" filename="Practica_M2_T5_AlejandroSalas10000.ply" visible="1">
+   <MLMatrix44>
+1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointColor="252 233 79 255" wireWidth="1" boxColor="234 234 234 255" wireColor="64 64 64 255" solidColor="192 192 192 255" pointSize="3">010111000000000000000110000001000100010010100000010100111011110000001001</RenderingOption>
+  </MLMesh>
+ </MeshGroup>
+ <RasterGroup/>
+</MeshLabProject>
